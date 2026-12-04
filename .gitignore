@@ -1,0 +1,25 @@
+﻿# Dependencies and build output
+node_modules/
+.firebase/
+.vercel/
+.netlify/
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets: never upload these
+.env
+.env.*
+*.p8
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+key.properties
+*service-account*.json
+*serviceAccount*.json
+*adminsdk*.json

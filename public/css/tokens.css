@@ -1,0 +1,34 @@
+/* tokens.css
+   Responsibility: brand design tokens only. No selectors besides :root.
+   Vorkalis is monochrome (black and white). The vaultara-* tokens exist
+   only for the Vaultara product panel, never for company chrome. */
+
+:root {
+  /* Vorkalis brand field */
+  --black: #060606;
+  --black-deep: #000000;
+  --surface: #111111;
+  --line: rgba(255, 255, 255, 0.10);
+
+  /* Text */
+  --text: #FFFFFF;
+  --text-dim: #B7B7B7;
+  --text-faint: #7C7C7C;
+
+  /* Controls: white is the action colour on a black field */
+  --action: #FFFFFF;
+  --action-hover: #E4E4E4;
+  --action-ink: #0A0A0A;
+
+  /* Vaultara product identity (used inside its panel only) */
+  --vaultara-navy: #10162E;
+  --vaultara-navy-deep: #0B1024;
+  --vaultara-blue: #00AAFF;
+  --ok: #58D6A3;
+  --warn: #FFC466;
+  --danger: #FF8A80;
+
+  /* Type */
+  --font-display: 'Exo 2', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
