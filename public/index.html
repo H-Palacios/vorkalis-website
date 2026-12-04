@@ -4,8 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vorkalis | Mobile apps built in South Africa</title>
-<meta name="description" content="Vorkalis (Pty) Ltd is a South African software company in Gqeberha. We build mobile apps that solve real everyday problems, starting with Vaultara.">
+<meta name="description" content="Vorkalis (Pty) Ltd is a South African software company in Gqeberha. We build mobile apps that solve real everyday problems, starting with Vaultara, the expiry date tracker with Ivy, its own assistant.">
+<link rel="canonical" href="https://vorkalis.com/">
+<meta name="theme-color" content="#060606">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vorkalis">
+<meta property="og:title" content="Vorkalis | Mobile apps built in South Africa">
+<meta property="og:description" content="We build mobile apps that solve real everyday problems, starting with Vaultara.">
+<meta property="og:url" content="https://vorkalis.com/">
+<meta property="og:image" content="https://vorkalis.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/vorkalis-mark.png">
+<link rel="apple-touch-icon" href="assets/vorkalis-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,69 +25,171 @@
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/components.css">
 <link rel="stylesheet" href="css/sections.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Vorkalis (Pty) Ltd",
+      "alternateName": "Vorkalis",
+      "url": "https://vorkalis.com/",
+      "logo": "https://vorkalis.com/assets/vorkalis-mark.png",
+      "email": "support@vorkalis.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Gqeberha",
+        "addressRegion": "Eastern Cape",
+        "addressCountry": "ZA"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Vaultara: Expiry Date Tracker",
+      "operatingSystem": "Android",
+      "applicationCategory": "ProductivityApplication",
+      "publisher": { "@type": "Organization", "name": "Vorkalis (Pty) Ltd" },
+      "url": "https://play.google.com/store/apps/details?id=com.vaultara.app"
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header>
   <div class="wrap nav">
-    <div class="brand">
-      <img src="assets/vorkalis-mark.png" alt="Vorkalis logo">
+    <a class="brand" href="#top" aria-label="Vorkalis home">
+      <img src="assets/vorkalis-mark.png" alt="" width="30" height="30">
       <span class="wordmark">Vorkalis</span>
-    </div>
+    </a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#apps">Apps</a>
+      <a href="#vaultara">Vaultara</a>
+      <a href="#approach">Approach</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<main>
-  <div class="hero">
+<main id="main">
+  <div class="hero" id="top">
     <img class="hero-mark" src="assets/vorkalis-mark.png" alt="" aria-hidden="true">
     <div class="wrap hero-inner">
+      <span class="eyebrow">Software company &middot; Gqeberha, South Africa</span>
       <h1>Apps that earn their place on your phone.</h1>
-      <p>Vorkalis is a South African software company. Every app we build goes after a real problem in your day and handles it properly, so you open it, get it done, and get on with your life.</p>
+      <p>Vorkalis builds mobile apps that take a real problem out of your day and handle it properly. You open them, get it done, and get on with your life.</p>
       <div class="hero-actions">
-        <a class="btn btn-solid" href="#apps">See our apps</a>
+        <a class="btn btn-solid" href="#vaultara">Meet Vaultara</a>
         <a class="btn btn-quiet" href="mailto:support@vorkalis.com">Get in touch</a>
+      </div>
+      <div class="trust">
+        <span class="pill">Registered South African company</span>
+        <span class="pill">Available in 86 languages</span>
+        <span class="pill">Supported long after launch</span>
       </div>
     </div>
   </div>
 
-  <section id="apps">
+  <section id="vaultara">
     <div class="wrap">
-      <h2>Apps</h2>
-      <p class="section-lede">Every Vorkalis app is built to do one job well. Vaultara is the first.</p>
+      <span class="eyebrow">What we make</span>
+      <h2>Our apps</h2>
+      <p class="section-lede">Every Vorkalis app is built to do one job well. Vaultara is the first: it makes sure nothing important in your life expires without you knowing. Open it to see what it does.</p>
 
-      <div class="feature">
-        <div>
-          <div class="feature-head">
-            <img class="app-icon" src="assets/vaultara-icon.png" alt="Vaultara app icon">
-            <div>
-              <h3>Vaultara</h3>
-              <p class="tagline">Never miss an expiry date</p>
+      <details class="product">
+        <summary class="product-summary">
+          <img class="app-icon" src="assets/vaultara-icon.png" alt="Vaultara app icon" width="64" height="64">
+          <div class="product-name">
+            <h3>Vaultara</h3>
+            <p class="tagline">Never miss an expiry date</p>
+          </div>
+          <span class="product-toggle">
+            <span class="more">See what it does</span><span class="less">Show less</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </span>
+        </summary>
+        <div class="product-body">
+          <p class="body">Passports, licences, insurance, warranties, subscriptions and memberships all expire on their own schedule. Vaultara keeps them in one place, watches every date and reminds you in good time, with insights and a calendar that show what needs attention first.</p>
+          <p class="body">Add records in seconds: scan a document, forward an email, or just ask Ivy, Vaultara's assistant, in your own words. It works for you alone, your family, or a whole team.</p>
+          <div class="product-actions">
+            <a class="btn btn-solid" href="https://play.google.com/store/apps/details?id=com.vaultara.app" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10.2-9.5L4 2.5zm11.6 10.8L6.9 21.4l11.4-6.6-2.7-1.5zm0-2.6l2.7-1.5L6.9 2.6l8.7 8.1zm4.1 2.3L22 12l-2.3-1.3-2.8 1.3 2.8 1.3z"/></svg>
+              Get it on Google Play
+            </a>
+            <span class="pill">App Store coming soon</span>
+          </div>
+          <p class="product-links">
+            <a href="https://vaultara-f49ab.web.app/privacy/" rel="noopener">Privacy Policy</a><span>&middot;</span>
+            <a href="https://vaultara-f49ab.web.app/terms/" rel="noopener">Terms of Service</a><span>&middot;</span>
+            <a href="https://vaultara-f49ab.web.app/delete/" rel="noopener">Delete an account</a>
+          </p>
+
+          <div class="features">
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+              <h4>Reminders that arrive in time</h4>
+              <p>Every record gets reminders before it expires, plus a monthly look ahead, so renewals never catch you off guard.</p>
+            </div>
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <h4>Ivy, your assistant</h4>
+              <p>Type or talk in your own words. Ivy adds and updates records, plans trips, explains official renewal steps and always asks before it saves.</p>
+            </div>
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+              <h4>Scan or forward</h4>
+              <p>Point your camera at a document, or forward a renewal email to your private Vaultara address. The details are filled in for you to check.</p>
+            </div>
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+              <h4>Insights and calendar</h4>
+              <p>See what expires this month at a glance, add your dates to your own calendar, and let Vaultara read the summary aloud.</p>
+            </div>
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+              <h4>Family and teams</h4>
+              <p>Share a household, keep records for the people you look after, and on Business manage staff documents and compliance in one place.</p>
+            </div>
+            <div class="card">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+              <h4>Private by design</h4>
+              <p>Lock sensitive records, sign in securely, and stay in control: nothing is shared unless you choose to, and you can delete your account at any time.</p>
             </div>
           </div>
-          <p class="body">The documents, licences, and subscriptions in your life all expire on their own schedule. Vaultara keeps them in one place, watches the dates for you, and reminds you in time, with smart insights that flag what needs attention first.</p>
-          <p class="status">In closed testing. Launching on Google Play and the App Store.</p>
+
+          <div class="plans" aria-label="Plans">
+            <div class="plan"><b>Free</b><span>Track your own records with reminders.</span></div>
+            <div class="plan"><b>Individual</b><span>Ivy, scanning, forwarding and insights.</span></div>
+            <div class="plan"><b>Family</b><span>A shared household and the people you care for.</span></div>
+            <div class="plan"><b>Business</b><span>Staff records, compliance reports and client links.</span></div>
+          </div>
         </div>
-        <div class="vignette" aria-hidden="true">
-          <div class="row">
-            <span class="dot d-warn"></span>
-            <span class="name">Vehicle licence disc</span>
-            <span class="state s-warn">12 days left</span>
-          </div>
-          <div class="row">
-            <span class="dot d-ok"></span>
-            <span class="name">Passport</span>
-            <span class="state">Valid until 2031</span>
-          </div>
-          <div class="row">
-            <span class="dot d-danger"></span>
-            <span class="name">Gym membership</span>
-            <span class="state s-danger">Expired 2 days ago</span>
-          </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="approach">
+    <div class="wrap">
+      <span class="eyebrow">How we build</span>
+      <h2>Small team, high standards.</h2>
+      <p class="section-lede">Every app that carries the Vorkalis name follows the same three rules.</p>
+      <div class="principles">
+        <div class="principle">
+          <span class="num">01</span>
+          <h3>Solve a real problem</h3>
+          <p>We start from something that genuinely costs people time, money or stress, and build the simplest thing that makes it go away.</p>
+        </div>
+        <div class="principle">
+          <span class="num">02</span>
+          <h3>Respect your data</h3>
+          <p>Your information belongs to you. We collect what the app needs, explain it in plain language and never sell it.</p>
+        </div>
+        <div class="principle">
+          <span class="num">03</span>
+          <h3>Stay after launch</h3>
+          <p>Shipping is the start. We keep improving our apps, answer support ourselves and stand behind what we publish.</p>
         </div>
       </div>
     </div>
@@ -83,10 +197,12 @@
 
   <section id="about">
     <div class="wrap">
-      <h2>About</h2>
+      <span class="eyebrow">About</span>
       <div class="about-grid">
         <div>
-          <p>Vorkalis (Pty) Ltd is a registered South African software company based in Gqeberha, Eastern Cape. We build and publish our own mobile apps under the Vorkalis name, and every product we ship stays our responsibility long after launch, through updates and direct support.</p>
+          <h2>Built in Gqeberha, made for everywhere.</h2>
+          <p>Vorkalis (Pty) Ltd is a registered South African software company based in Gqeberha, Eastern Cape. We build and publish our own mobile apps under the Vorkalis name.</p>
+          <p>Our apps are made in South Africa and used around the world, in 86 languages. Every product we ship stays our responsibility long after launch, through updates and direct support.</p>
         </div>
         <div class="facts">
           <div class="fact"><span class="k">Legal name</span><span class="v">Vorkalis (Pty) Ltd</span></div>
@@ -94,27 +210,63 @@
           <div class="fact"><span class="k">Founded</span><span class="v">2026</span></div>
           <div class="fact"><span class="k">Based in</span><span class="v">Gqeberha, South Africa</span></div>
           <div class="fact"><span class="k">Focus</span><span class="v">Mobile app development</span></div>
+          <div class="fact"><span class="k">Support</span><span class="v"><a href="mailto:support@vorkalis.com">support@vorkalis.com</a></span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="contact">
+  <section id="contact">
     <div class="wrap">
-      <h2>Contact</h2>
-      <p>For questions about our apps, support requests, or business enquiries, email us and we'll get back to you.</p>
-      <a class="btn btn-solid" href="mailto:support@vorkalis.com">Email support@vorkalis.com</a>
+      <div class="contact-box">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's talk.</h2>
+        <p>Questions about our apps, support requests or business enquiries: email us and a real person will get back to you.</p>
+        <a class="btn btn-solid" href="mailto:support@vorkalis.com">Email support@vorkalis.com</a>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 Vorkalis (Pty) Ltd. Registration 2026/389441/07.</span>
-    <span class="brandline">Intelligence &bull; Innovation &bull; Infinity</span>
-    <span>Gqeberha, South Africa</span>
+    <div class="foot-top">
+      <a class="brand" href="#top" aria-label="Vorkalis home">
+        <img src="assets/vorkalis-mark.png" alt="" width="30" height="30">
+        <span class="wordmark">Vorkalis</span>
+      </a>
+      <div class="foot-cols">
+        <div>
+          <b>Company</b>
+          <a href="#approach">Approach</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <b>Vaultara</b>
+          <a href="https://play.google.com/store/apps/details?id=com.vaultara.app" rel="noopener">Google Play</a>
+          <a href="https://vaultara-f49ab.web.app/privacy/" rel="noopener">Privacy Policy</a>
+          <a href="https://vaultara-f49ab.web.app/terms/" rel="noopener">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Vorkalis (Pty) Ltd. Registration 2026/389441/07.</span>
+      <span class="brandline">Intelligence &bull; Innovation &bull; Infinity</span>
+      <span>Gqeberha, South Africa</span>
+    </div>
   </div>
 </footer>
 
+<script>
+  // Links to #vaultara (the menu and "Meet Vaultara") open the dropdown.
+  (function () {
+    var panel = document.querySelector('details.product');
+    if (!panel) return;
+    function openIfLinked() { if (location.hash === '#vaultara') panel.open = true; }
+    window.addEventListener('hashchange', openIfLinked);
+    openIfLinked();
+  })();
+</script>
 </body>
 </html>
