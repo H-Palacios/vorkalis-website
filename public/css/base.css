@@ -1,3 +1,6 @@
+/* base.css
+   Responsibility: reset, page defaults and type scale. No components. */
+
 * {
   margin: 0;
   padding: 0;
@@ -6,6 +9,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -27,25 +31,33 @@ body {
   font-size: 17px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  display: block;
+  max-width: 100%;
 }
 
 h1 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(36px, 6vw, 58px);
-  line-height: 1.1;
-  letter-spacing: -0.005em;
+  font-size: clamp(38px, 6.2vw, 64px);
+  line-height: 1.06;
+  letter-spacing: -0.01em;
 }
 
 h2 {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(26px, 3.6vw, 34px);
+  font-size: clamp(28px, 3.8vw, 40px);
+  line-height: 1.15;
 }
 
 h3 {
   font-family: var(--font-display);
   font-weight: 700;
+  line-height: 1.2;
 }
 
 a {
@@ -64,9 +76,36 @@ a:hover {
 }
 
 .wrap {
-  max-width: 1000px;
+  max-width: var(--wrap);
   margin: 0 auto;
   padding: 0 24px;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  z-index: 100;
+  background: var(--action);
+  color: var(--action-ink);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.skip:focus {
+  left: 12px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin-bottom: 14px;
 }
 
 ::selection {
